@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Web PKI Revocation is Broken (but we can fix it!)
 ---
 

@@ -8,7 +8,7 @@ updates:
       timezone: "UTC"
     assignees:
       - "mcpherrinm"
-  - package-ecosystem: "bundler"
+  - package-ecosystem: "docker"
     directory: "/"
     schedule:
       interval: "monthly"

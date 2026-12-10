@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Shining a new light on Certificate Transparency
 ---
 

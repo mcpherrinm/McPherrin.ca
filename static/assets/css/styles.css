@@ -109,6 +109,7 @@ div#main img {
 }
 
 pre {
+  background-color: #f7f7f7;
   font-size: 0.8em;
   overflow-x: auto;
 }

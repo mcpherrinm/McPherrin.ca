@@ -1,0 +1,7 @@
+{{ define "main" -}}
+{{ if eq .Section "posts" -}}
+<span class=date>{{ .Date.Format "2006-01-02" }}</span>
+<h2>{{ .Title }}</h2>
+{{ end -}}
+{{ .Content }}
+{{- end }}

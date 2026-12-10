@@ -4,10 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/rouge-github.css">
+    <link rel="stylesheet" href="/assets/css/syntax.css">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    {% seo %}
-    {% feed_meta %}
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ partial "opengraph.html" . }}
+    {{- with site.Home.OutputFormats.Get "rss" }}
+    <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+    {{- end }}
   </head>
   <body>
     <div id=drop>
@@ -20,7 +24,7 @@
       </div>
     </div>
     <div id=main>
-{{ content }}
+{{ block "main" . }}{{ end }}
     </div>
   </body>
 </html>

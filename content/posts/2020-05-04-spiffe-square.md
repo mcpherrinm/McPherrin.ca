@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Operationalizing SPIRE at Square
 ---
 
