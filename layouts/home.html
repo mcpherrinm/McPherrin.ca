@@ -1,0 +1,13 @@
+{{ define "main" -}}
+<h2>Posts</h2>
+<ul class=posts>
+{{- range where site.RegularPages "Section" "posts" }}
+<li>
+	<span class=date>{{ .Date.Format "2006-01-02" }}</span>
+	<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+	{{ .Summary }}
+	<a class=more href="{{ .RelPermalink }}">...</a>
+</li>
+{{- end }}
+</ul>
+{{- end }}

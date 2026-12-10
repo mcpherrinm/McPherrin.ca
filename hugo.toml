@@ -1,0 +1,26 @@
+baseURL = "https://mcpherrin.ca/"
+title = "Matthew McPherrin"
+locale = "en-CA"
+disableKinds = ["section", "taxonomy", "term"]
+summaryLength = 1 # summaries are the first paragraph
+
+[params]
+description = "Matthew McPherrin's Website"
+
+[frontmatter]
+date = [":filename", ":default"]
+
+[permalinks.page]
+posts = "/:year/:month/:day/:slug"
+
+[uglyURLs]
+posts = true # /2019/10/23/blog.html
+
+[outputFormats.rss]
+baseName = "feed" # /feed.xml
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+noClasses = false

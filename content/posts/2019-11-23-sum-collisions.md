@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Colliding the sum checksum
 ---
 
