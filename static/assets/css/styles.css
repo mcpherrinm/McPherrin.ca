@@ -113,3 +113,21 @@ pre {
   font-size: 0.8em;
   overflow-x: auto;
 }
+
+figure.codeblock {
+  margin: 1em 0;
+}
+
+figure.codeblock pre {
+  margin: 0;
+  padding: 0.5em;
+}
+
+figure.codeblock figcaption {
+  background-color: #e8e8e8;
+  color: #555;
+  font-family: monospace;
+  font-size: 0.7em;
+  line-height: 1.2;
+  padding: 0.3em 0.57em; /* lines up with the code below */
+}

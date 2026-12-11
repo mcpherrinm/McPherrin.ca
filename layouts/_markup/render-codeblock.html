@@ -1,0 +1,9 @@
+{{- $label := .Attributes.title -}}
+<figure class="codeblock">
+  {{- with $label }}<figcaption>{{ . }}</figcaption>{{ end }}
+  {{- if .Type }}
+    {{- transform.Highlight .Inner .Type .Options }}
+  {{- else -}}
+    <pre tabindex="0"><code>{{ .Inner }}</code></pre>
+  {{- end }}
+</figure>
