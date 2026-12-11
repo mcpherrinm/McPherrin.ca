@@ -1,6 +1,8 @@
 ---
 title: About Matthew McPherrin
 url: /about.html
+build:
+  list: never # keep out of the RSS feed
 ---
 
 Professionally, I'm interested in information security, systems programming,
