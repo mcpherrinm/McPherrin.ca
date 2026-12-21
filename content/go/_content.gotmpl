@@ -1,0 +1,14 @@
+{{- /* One page per Go module listed in data/go.yaml. See layouts/baseof.html. */ -}}
+{{- range hugo.Data.go }}
+  {{- $importPath := printf "mcpherrin.ca/%s" .name }}
+  {{- $.AddPage (dict
+    "path" .name
+    "title" $importPath
+    "params" (dict "repo" .repo)
+    "build" (dict "list" "never" "render" "always")
+    "content" (dict
+      "mediaType" "text/markdown"
+      "value" (printf "Go module [%s](https://pkg.go.dev/%s), hosted at <%s>." $importPath $importPath .repo)
+    )
+  ) }}
+{{- end }}
