@@ -12,6 +12,7 @@ date = [":filename", ":default"]
 
 [permalinks.page]
 posts = "/:year/:month/:day/:slug"
+go = "/:contentbasename/" # Go vanity import paths, generated from data/go.yaml
 
 [uglyURLs]
 posts = true # /2019/10/23/blog.html

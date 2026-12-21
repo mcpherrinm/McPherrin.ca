@@ -1,0 +1,4 @@
+# Go vanity import paths: each entry is served at https://mcpherrin.ca/<name>
+# and makes `mcpherrin.ca/<name>` importable from the given git repo.
+- name: mirror-mirror
+  repo: https://github.com/mcpherrinm/mirror-mirror
